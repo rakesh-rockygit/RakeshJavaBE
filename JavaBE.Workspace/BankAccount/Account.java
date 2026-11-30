@@ -15,7 +15,7 @@ public class Account {
 
         Account account1 = new Account(10000);
         account1.number = 16;
-        account1.amount = 14000;
+        account1.amount = 19000;
         account1.name = "rocky";
         account1.accountno = 985076899;
         account1.withdraw = 9000;
