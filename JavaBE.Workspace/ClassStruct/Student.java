@@ -26,7 +26,7 @@ public class Student {
 
         Student s1 = new Student("Sara", 4.8);
         Student s2 = new Student("Ali", 3.2);
-        // Student s3 = new Student("Leyla",3.5);
+        Student s3 = new Student("Leyla",3.5);
         Student s4 = new Student("Ali", 3.2);
 
         
