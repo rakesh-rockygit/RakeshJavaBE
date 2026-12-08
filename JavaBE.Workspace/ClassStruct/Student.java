@@ -33,6 +33,7 @@ public class Student {
         System.out.println(Student.totalStudents);
         System.out.println(s1.gpa);
         System.out.println(s2.name);
+        System.out.println(s3.name);
 
     }
 
