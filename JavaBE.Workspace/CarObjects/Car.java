@@ -32,6 +32,7 @@ public class Car {
         travelWork();
         placeThings();
         caraVan();
+        campIng();
     }
 
     // methods
@@ -50,5 +51,9 @@ public class Car {
   
         private void caraVan() {
         System.out.println("can used as minihome");
+        }
+
+        private void campIng() {
+        System.out.println("can go out in the woods");
     }
 }
