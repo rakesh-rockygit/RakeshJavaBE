@@ -28,7 +28,7 @@ public class Car {
     double version;
 
     public void car() {
-        offRoad();
+      //  offRoad();
         travelWork();
         placeThings();
         caraVan();
@@ -37,9 +37,9 @@ public class Car {
 
     // methods
 
-    private void offRoad() {
+   /* private void offRoad() {
         System.out.println("can go camping");
-    }
+    }*/
 
     private void travelWork() {
         System.out.println("travel to places ");
