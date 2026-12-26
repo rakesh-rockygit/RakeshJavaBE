@@ -37,13 +37,13 @@ public class Car {
 
     // methods
 
-   /* private void offRoad() {
+    private void offRoad() {
         System.out.println("can go camping");
-    }*/
-
+    }
+/*
     private void travelWork() {
         System.out.println("travel to places ");
-    }
+    }*/
 
     private void placeThings() {
         System.out.println("can place things inside");
